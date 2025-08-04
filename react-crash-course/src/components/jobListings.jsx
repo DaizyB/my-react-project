@@ -1,9 +1,9 @@
 import React from 'react'
 import jobs from '../jobs.json'
-import JobListing from  './jobListing'
+import JobListing from  './JobListing'
 
 
-const jobListings = () => {
+const JobListings = () => {
   const recentJobs = jobs.slice(0,3);
 
   return (
@@ -22,4 +22,4 @@ const jobListings = () => {
   )
 }
 
-export default jobListings
+export default JobListings
