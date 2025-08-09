@@ -6,7 +6,7 @@ const JobsPage = () => {
  const [jobs,setJobs] = useState();
 
   useEffect(()=>{ 
-    fetch ("http://localhost:8000/jobs")
+    fetch ("/api/jobs")
     .then((res) =>res.json())
       .then((data) =>{setJobs(data.jobs)})
         .catch((err) => console.error(err));
