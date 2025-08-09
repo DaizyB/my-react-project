@@ -1,6 +1,6 @@
 import React from 'react'
 import Hero from '../Hero';
-import Homecards from '../Homecards';import JobListings from '../jobListings';
+import Homecards from '../Homecards';import JobListings from '../JobListings';
 import ViewAllJobs from '../ViewAllJobs';
 
 
